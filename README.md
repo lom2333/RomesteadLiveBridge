@@ -34,9 +34,7 @@ RomesteadLiveBridge.dll
 
 ## 加载方式
 
-这个 DLL 不是游戏官方文件
-
-它需要由外部补丁或其他加载方式注入/加载到游戏进程中。本工作区目前使用的方式是给游戏目录中的 `Romestead.dll` 打一个小补丁，让游戏运行后加载 `RomesteadLiveBridge.dll`。
+它需要由外部补丁或其他加载方式注入/加载到游戏进程中。方式是给游戏目录中的 `Romestead.dll` 打一个小补丁，让游戏运行后加载 `RomesteadLiveBridge.dll`。
 
 ## 协议
 
