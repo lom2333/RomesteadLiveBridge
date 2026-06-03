@@ -34,7 +34,7 @@ RomesteadLiveBridge.dll
 
 ## 加载方式
 
-这个 DLL 不是游戏官方文件，也不会被 Steam 验证完整性恢复。
+这个 DLL 不是游戏官方文件
 
 它需要由外部补丁或其他加载方式注入/加载到游戏进程中。本工作区目前使用的方式是给游戏目录中的 `Romestead.dll` 打一个小补丁，让游戏运行后加载 `RomesteadLiveBridge.dll`。
 
@@ -68,9 +68,3 @@ ERR<TAB>message
 ```
 
 `get_inventory` 的 `message` 是 JSON。
-
-## 开源注意
-
-这个目录不包含任何游戏官方 DLL、资源文件、反编译源码或用户存档。
-
-发布前请自行选择并添加开源许可证，例如 MIT、Apache-2.0、GPL 等。
